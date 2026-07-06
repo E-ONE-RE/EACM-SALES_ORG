@@ -1,0 +1,50 @@
+managed implementation in class /EACM/BP_R_T001 unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for /EACM/R_T001 alias /eacm/rT001
+persistent table /EACM/T001
+extensible
+draft table /EACM/T001_D
+etag master LocalLastChangedAt
+lock master total etag ChangedAt
+authorization master( global )
+{
+  field ( mandatory : create )
+   Bukrs;
+
+  field ( readonly )
+   CreatedBy,
+   CreatedAt,
+   ChangedBy,
+   ChangedAt,
+   LocalLastChangedAt;
+
+  field ( readonly : update )
+   Bukrs;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for /EACM/T001 corresponding extensible
+  {
+    Bukrs = BUKRS;
+    Butxt = BUTXT;
+    Land1 = LAND1;
+    Waers = waers;
+    CreatedBy = CREATED_BY;
+    CreatedAt = CREATED_AT;
+    ChangedBy = CHANGED_BY;
+    ChangedAt = CHANGED_AT;
+    LocalLastChangedAt = LOCAL_LAST_CHANGED_AT;
+  }
+
+}

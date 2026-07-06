@@ -1,0 +1,5 @@
+@EndUserText.label: '/EACM/M_TVTW_SD'
+define service /EACM/M_TVTW_SD
+  provider contracts odata_v4_ui {
+  expose /EACM/C_TVTW as TVTW;
+}

@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for /EACM/C_T001'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: '/EACM/C_T001'
+  }
+}
+define service /EACM/UI_T001_O4 provider contracts odata_v4_ui {
+  expose /EACM/C_T001;
+}
