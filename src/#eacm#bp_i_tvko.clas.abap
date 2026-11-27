@@ -1,4 +1,6 @@
 CLASS /eacm/bp_i_tvko DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_tvko.
+protected section.
+private section.
 ENDCLASS.
 
 

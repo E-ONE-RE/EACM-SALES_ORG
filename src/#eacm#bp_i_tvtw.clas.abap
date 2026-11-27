@@ -1,4 +1,6 @@
 CLASS /eacm/bp_i_tvtw DEFINITION PUBLIC ABSTRACT FINAL FOR BEHAVIOR OF /eacm/i_tvtw.
+protected section.
+private section.
 ENDCLASS.
 
 
